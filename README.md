@@ -1,0 +1,2 @@
+# Credit-Risk-Assessment-Portfolio-Debt-Group-Classification-Traditional-vs.-Machine-Learning-Models
+Credit risk rating system classifying Vietnamese bank loans into 5 debt groups (SBV Circular 11) to catch Non-Performing Loans early. Compares Logistic Regression, Random Forest, and XGBoost (Gini 0.806, NPL Recall 0.827) using leakage-free SMOTE CV, SHAP explainability, and Out-of-sample drift auditing (PSI).
